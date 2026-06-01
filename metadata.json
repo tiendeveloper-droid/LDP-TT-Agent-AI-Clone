@@ -1,0 +1,8 @@
+{
+  "name": "TT Agent AI Clone",
+  "description": "A modern AI Agent landing page for conversational commerce with catalog understanding and analytics features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
